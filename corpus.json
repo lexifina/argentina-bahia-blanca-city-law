@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/bahia-blanca/acts",
+ "path": "argentina/buenos-aires/bahia-blanca/acts",
+ "acts": 97,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Bahía Blanca (SIBOM)",
+ "name": "Bahía Blanca",
+ "code": "AR-B-BAHIA-BLANCA",
+ "language": "es",
+ "coverage": "97 acts, 97 dated versions from 2026-07-12 to 2026-10-25; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-07-12",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Boletín Oficial Municipal de Bahía Blanca (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
